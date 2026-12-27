@@ -77,7 +77,7 @@ It contains two interactive dashboard pages designed to help understand employee
 
 **Project Files**
 
-- `Mathrubhumi_employee_insights_project.pbix`
+- `Mathrubhumi employee insights project (1).pbix`
 
 **Team**
 
